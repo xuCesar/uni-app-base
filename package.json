@@ -1,0 +1,49 @@
+{
+  "name": "uni-app-base",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.2.1",
+  "description": "Lightweight uni-app Vue 3 base framework with Pinia, Vue Query, typed cache and typed routing.",
+  "scripts": {
+    "dev:h5": "uni -p h5",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:h5": "uni build -p h5",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "typecheck": "vue-tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-app-plus": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-components": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-h5": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-alpha-5010220260529001",
+    "@tanstack/match-sorter-utils": "^8.19.4",
+    "@tanstack/query-core": "^5.66.0",
+    "@tanstack/vue-query": "^5.66.0",
+    "pinia": "2.1.7",
+    "vue": "3.4.21",
+    "vue-demi": "^0.14.10"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^4.14.1",
+    "@dcloudio/types": "3.4.31",
+    "@dcloudio/uni-automator": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-cli-shared": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5010220260529001",
+    "@types/node": "^22.13.1",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/devtools-api": "^6.6.4",
+    "@vue/server-renderer": "3.4.21",
+    "@vue/test-utils": "^2.4.6",
+    "eslint": "^9.20.0",
+    "jsdom": "^25.0.1",
+    "sass": "^1.83.4",
+    "typescript": "5.7.3",
+    "vite": "5.2.8",
+    "vitest": "^3.0.5",
+    "vue-tsc": "^2.2.0"
+  }
+}
